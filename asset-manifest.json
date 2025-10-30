@@ -1,10 +1,13 @@
 {
   "files": {
+    "main.css": "/gymnasium-quest/static/css/main.a9112252.css",
     "main.js": "/gymnasium-quest/static/js/main.507f877d.js",
     "index.html": "/gymnasium-quest/index.html",
+    "main.a9112252.css.map": "/gymnasium-quest/static/css/main.a9112252.css.map",
     "main.507f877d.js.map": "/gymnasium-quest/static/js/main.507f877d.js.map"
   },
   "entrypoints": [
+    "static/css/main.a9112252.css",
     "static/js/main.507f877d.js"
   ]
 }
